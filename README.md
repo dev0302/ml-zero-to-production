@@ -14,7 +14,9 @@ Alongside the code and Jupyter notebooks in this repository, I keep a personal k
 
 <div align="center">
   <a href="https://shocking-pike-752.notion.site/Machine-Learning-ML-3cf709f7a9de80fe98f6c71fbad8cf95">
-    <img src="https://img.shields.io/badge/NOTION-My%20Machine%20Learning%20Notes-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Open my personal Machine Learning notes in Notion" />
+    <img src="./assets/notion-icon.png" alt="Notion icon — open my personal Machine Learning notes" width="44" height="44" />
+    <br />
+    <strong>My Machine Learning Notes</strong>
   </a>
   <br />
   <sub>My notes · My learning journey · Maintained in Notion</sub>
