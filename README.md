@@ -10,13 +10,19 @@ The goal is to understand not only how to use ML libraries, but also the concept
 
 ## Personal Notes
 
-Alongside the code and Jupyter notebooks in this repository, I maintain a separate collection of detailed personal notes covering the concepts I learn throughout the journey.
+Alongside the code and Jupyter notebooks in this repository, I keep a personal knowledge base of the concepts I learn throughout my Machine Learning journey. These notes are written and curated by me as I study, and include explanations, observations, useful references, and extra learning material that complement the practical work here.
 
-The notes provide additional explanations, observations, references, and learning material that complement the practical work in this repository.
+<div align="center">
+  <a href="https://shocking-pike-752.notion.site/Machine-Learning-ML-3cf709f7a9de80fe98f6c71fbad8cf95">
+    <img src="https://img.shields.io/badge/NOTION-My%20Machine%20Learning%20Notes-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Open my personal Machine Learning notes in Notion" />
+  </a>
+  <br />
+  <sub>My notes · My learning journey · Maintained in Notion</sub>
+</div>
 
-**Machine Learning Notes:** [Machine Learning (ML)](https://shocking-pike-752.notion.site/Machine-Learning-ML-3cf709f7a9de80fe98f6c71fbad8cf95)
+**Open my notes:** [https://shocking-pike-752.notion.site/Machine-Learning-ML-3cf709f7a9de80fe98f6c71fbad8cf95](https://shocking-pike-752.notion.site/Machine-Learning-ML-3cf709f7a9de80fe98f6c71fbad8cf95)
 
-The GitHub repository focuses primarily on **implementation and practice**, while the Notion workspace serves as my **personal knowledge base and written notes**.
+This repository is where I put the ideas into practice with code and notebooks. My Notion page is where I build the accompanying **personal knowledge base and detailed written notes**.
 
 ---
 
